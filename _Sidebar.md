@@ -3,6 +3,7 @@
 **Using Sprigo**
 - [[Installation]]
 - [[AI Model Setup]]
+- [[Use on your phone]]
 - [[Voice and Microphone]]
 - [[FAQ]]
 - [[Troubleshooting]]

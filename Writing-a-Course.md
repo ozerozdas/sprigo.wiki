@@ -2,7 +2,7 @@
 
 A course is a single YAML file. It's a syllabus: it lists the levels, units and steps, and each step's vocabulary, grammar patterns and activity types. The AI writes the actual exercises from it, so you don't need to write questions or answers, and you don't need to code.
 
-Bundled courses are in [`courses/`](https://github.com/ozerozdas/sprigo/tree/master/courses). [`es.yml`](https://github.com/ozerozdas/sprigo/blob/master/courses/es.yml) is a compact A1 course, and [`en.yml`](https://github.com/ozerozdas/sprigo/blob/master/courses/en.yml) goes up to C2.
+Bundled courses are in [`courses/`](https://github.com/ozerozdas/sprigo/tree/master/courses). English, Spanish, French, German, Turkish and Hungarian go from A1 to C2, Dutch from A1 to C1, and Italian, Portuguese, Romanian and Persian have A1 so far. [`es.yml`](https://github.com/ozerozdas/sprigo/blob/master/courses/es.yml) is a compact A1 course, and [`en.yml`](https://github.com/ozerozdas/sprigo/blob/master/courses/en.yml) goes up to C2. The Italian snippet below is only an example: adding A2 to an existing course is as welcome as a new language.
 
 ## Shape
 
@@ -50,6 +50,13 @@ levels:
 `learn`, `translate`, `word_select`, `match`, `word_bank`, `fill_blank`, `multiple_choice`, `listen_type`, `listen_select`, `image_select`, `sentence_complete`, `error_correct`, `dialogue`, `speak`, `story`, `roleplay`, `video_call`
 
 The source of truth is [`src/course.ts`](https://github.com/ozerozdas/sprigo/blob/master/src/course.ts).
+
+## Right-to-left courses
+
+Persian is written right to left. The app stays left to right and only the target-language text turns, so the file needs nothing special for direction. Two spelling rules matter:
+
+- Use Persian yeh (ی) and kaf (ک), never the Arabic look-alikes (ي, ك). A test enforces this in `courses/fa.yml`.
+- Join a prefix to its word with a zero-width non-joiner (ZWNJ, U+200C), as written Persian does (میروم), not with a space.
 
 ## Try it
 

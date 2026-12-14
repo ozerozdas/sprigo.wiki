@@ -28,11 +28,11 @@ Both Apple silicon and Intel builds are on the [Releases](https://github.com/oze
 
 ## Windows
 
-Download the installer (`.msi` or `-setup.exe`) from [Releases](https://github.com/ozerozdas/sprigo/releases/latest) and run it. If SmartScreen warns about an unknown publisher, choose **More info → Run anyway**.
+Download the installer (`.msi` or `-setup.exe`) for x64 or ARM from [Releases](https://github.com/ozerozdas/sprigo/releases/latest) and run it. If SmartScreen warns about an unknown publisher, choose **More info → Run anyway**.
 
 ## Linux
 
-The install script works on x86_64:
+The install script works on x86_64 and 64-bit ARM (aarch64):
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/ozerozdas/sprigo/master/install.sh | sh
@@ -42,7 +42,7 @@ curl -fsSL https://raw.githubusercontent.com/ozerozdas/sprigo/master/install.sh 
 
 ## Updates
 
-Sprigo updates itself. It checks GitHub for new versions, and you can check by hand under **Settings → Updates**. The update installs after a restart.
+Sprigo updates itself. It checks GitHub for new versions, and you can check by hand in **Settings → Profile**, next to the version. The update installs after a restart.
 
 ## Next step
 
